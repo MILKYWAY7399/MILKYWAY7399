@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 First-year Computer Science student at IIIT Delhi<br><br>🎵 Building **DJ U BEE** – a Discord music bot<br><br>🐍 Learning Python, Git, Linux & Open Source<br><br>💻 Interested in Systems Programming, Backend Development and AI<br><br>🌱 Always building, always learning.
+🎓 First-year Computer Science student at IIIT Delhi<br><br>🎵 Building **GRAPH SCOPE** – a C++ graph data visualiser<br><br>🐍 Learning Python, Git, Linux & Open Source<br><br>💻 Interested in Systems Programming, Backend Development and AI<br><br>🌱 Always building, always learning.
 
 
 ## 🌐 Socials:
